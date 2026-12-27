@@ -1,0 +1,17 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_PASSWORD: localonly
+  backend:
+    build: ./backend
+    environment:
+      PGHOST: db
+      PGUSER: postgres
+      PGPASSWORD: localonly
+      PGDATABASE: postgres
+    depends_on: [db]
+  frontend:
+    build: ./frontend
+    ports: ["8080:80"]
+    depends_on: [backend]
