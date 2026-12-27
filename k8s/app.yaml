@@ -12,7 +12,7 @@ spec:
     spec:
       containers:
         - name: backend
-          image: ghcr.io/alby-george-shiju/end-to-end-cloud-infrastructure-provisioning-and-ci-cd-deployment-on-aws/backend:977e090439d3a8adf2d9ac568808042f638e7692
+          image: ghcr.io/alby-george-shiju/end-to-end-ci-cd-gitops-kubernetes/backend:bb9409ede87c78a1c4a2ffce8734f790ac7ec01c
           env:
             - { name: PGHOST, value: db }
             - { name: PGUSER, value: postgres }
@@ -40,7 +40,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: ghcr.io/alby-george-shiju/end-to-end-cloud-infrastructure-provisioning-and-ci-cd-deployment-on-aws/frontend:977e090439d3a8adf2d9ac568808042f638e7692
+          image: ghcr.io/alby-george-shiju/end-to-end-ci-cd-gitops-kubernetes/frontend:bb9409ede87c78a1c4a2ffce8734f790ac7ec01c
 ---
 apiVersion: v1
 kind: Service
