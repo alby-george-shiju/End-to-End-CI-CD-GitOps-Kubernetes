@@ -4,7 +4,7 @@ metadata: { name: notes, namespace: argocd }
 spec:
   project: default
   source:
-    repoURL: https://github.com/alby-george-shiju/End-to-End-Cloud-Infrastructure-Provisioning-and-CI-CD-Deployment-on-AWS.git
+    repoURL: https://github.com/alby-george-shiju/End-to-End-CI-CD-GitOps-Kubernetes.git
     targetRevision: main
     path: k8s
   destination:
